@@ -5,7 +5,7 @@ In web3, trust is a screenshot and a follower count.
 
 I built TrustKit: EAS attestations for builders, delivered work and identity. Signed onchain, portable across apps, verifiable by anyone.
 
-Demo: DEMO_URL
+Demo: https://trustkit-omega.vercel.app/
 1 slot this week: $350 fixed, 48h. DM "TRUST".
 
 ## LinkedIn
@@ -19,7 +19,7 @@ I built TrustKit — a working demo that replaces that with EAS attestations:
 • A trust card any app can verify by UID
 • Portable reputation across apps and chains
 
-Demo: DEMO_URL
+Demo: https://trustkit-omega.vercel.app/
 
 I'm opening 1 fixed-scope slot this week:
 ✅ Attestation integration in your app

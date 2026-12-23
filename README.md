@@ -1,5 +1,7 @@
 # TrustKit — Portable onchain reputation (EAS attestations)
 
+**Live:** https://trustkit-omega.vercel.app/
+
 TrustKit is a frontier-tech amplifier demo: it shows how an app can use **EAS (Ethereum Attestation Service)** to issue **verifiable, portable trust signals** for builders, delivered work and identity.
 
 **The point (marketing/sales):** this is not "attestations plumbing" — it's trust and conversion. Fewer fake users, less manual review, portable reputation.
